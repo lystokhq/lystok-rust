@@ -1,5 +1,5 @@
 //! Shapes of the Lystok API v1, with the field names the API uses.
-//! Reference: <https://api.lystok.com/docs>
+//! Reference: <https://lystok-api.voloshyn.space/docs>
 
 use std::collections::BTreeMap;
 

@@ -11,7 +11,7 @@ use serde::de::DeserializeOwned;
 use crate::error::{self, Error, Issue};
 use crate::resources::{Contacts, Emails, Webhooks};
 
-const DEFAULT_BASE_URL: &str = "https://api.lystok.com";
+const DEFAULT_BASE_URL: &str = "https://lystok-api.voloshyn.space";
 const RETRY_STATUSES: [u16; 6] = [408, 429, 500, 502, 503, 504];
 const USER_AGENT_VALUE: &str = concat!("lystok-rust/", env!("CARGO_PKG_VERSION"));
 
@@ -95,7 +95,7 @@ impl LystokBuilder {
         self
     }
 
-    /// Default `https://api.lystok.com`.
+    /// Default `https://lystok-api.voloshyn.space`.
     pub fn base_url(mut self, base_url: impl Into<String>) -> Self {
         self.base_url = Some(base_url.into());
         self
